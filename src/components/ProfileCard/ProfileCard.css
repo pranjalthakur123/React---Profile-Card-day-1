@@ -1,0 +1,16 @@
+.profile-card {
+    border: 1px solid grey;
+    width: 300px;
+    padding:20px;
+    border-radius: 10px;
+    background-color: #f5bbbb;
+    margin: 0 auto;
+}
+.profile-list .profile-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.profile-button:hover {
+    background-color: #14875b;
+}
