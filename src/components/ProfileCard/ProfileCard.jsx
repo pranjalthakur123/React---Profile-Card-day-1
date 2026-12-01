@@ -1,12 +1,12 @@
 import './ProfileCard.css'
-function ProfileCard(){
+function ProfileCard(props){
     return (
         <section className ="profile-card">
             <div className ="profile-border">
                 <ul className = "profile-list">
-                    <li className ="profile-item">Name: Pranjal Thakur</li>
-                    <li className ="profile-item">Role: Full Stack Developer</li>
-                    <li className ="profile-item">Your skills: React, JavaScript, Node.js</li>
+                    <li className ="profile-item">Name: {props.name}</li>
+                    <li className ="profile-item">Role: {props.role}</li>
+                    <li className ="profile-item">Your skills: {props.skills}</li>
                 </ul>
                 <button className = "profile-button">Contact Me</button>
             </div>
