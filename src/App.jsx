@@ -1,8 +1,9 @@
 
 import './App.css'
 import ProfileCard from './components/ProfileCard/ProfileCard'
-import Counter from './components/Counter/Counter'
-
+import Counter from './components/counter/Counter'
+import Greeting from './components/Greeting/Greeting'
+import Login from './components/Login/Login'
 function App() {
   
   return (
@@ -11,7 +12,9 @@ function App() {
     <ProfileCard  name="John Doe" role="Full Stack Developer" skills="React, JavaScript, Node.js"/>
     <ProfileCard name="Rohan Sharma" role="Frontend Developer" skills="React, HTML, CSS"/>
     <ProfileCard name="Amit Singh" role="Backend Developer" skills="Node.js, Express, MongoDB"/> */}
-    <Counter />
+    {/* <Counter /> */}
+    {/* <Greeting /> */}
+    <Login />
     </>
   )
 }
