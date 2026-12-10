@@ -5,6 +5,8 @@ import Counter from './components/counter/Counter'
 import Greeting from './components/Greeting/Greeting'
 import Login from './components/Login/Login'
 import StudentList from './components/StudentList/StudentList'
+import Timer from './Timer/Timer'
+import Input from './InputRefHook/Input'
 function App() {
   
   return (
@@ -16,7 +18,9 @@ function App() {
     {/* <Counter /> */}
     {/* <Greeting /> */}
     {/* <Login /> */}
-    <StudentList />
+    {/* <StudentList /> */}
+    {/* <Timer /> */}
+    <Input />
     </>
   )
 }
