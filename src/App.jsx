@@ -7,6 +7,7 @@ import Login from './components/Login/Login'
 import StudentList from './components/StudentList/StudentList'
 import Timer from './Timer/Timer'
 import Input from './InputRefHook/Input'
+import Square from './UseMemo/Square'
 function App() {
   
   return (
@@ -20,9 +21,31 @@ function App() {
     {/* <Login /> */}
     {/* <StudentList /> */}
     {/* <Timer /> */}
-    <Input />
+    {/* <Input /> */}
+    <Square />
     </>
   )
 }
 
 export default App
+
+
+// import { useRef } from "react";
+
+// function App() {
+//     const countRef = useRef(0);
+
+//     const handleClick = () => {
+//         countRef.current++;
+//         console.log(countRef.current);
+//     };
+
+//     return (
+//         <div>
+//             <h1>useRef Example {countRef.current}</h1>
+//             <button onClick={handleClick}>Increase</button>
+//         </div>
+//     );
+// }
+
+// export default App;
